@@ -40,7 +40,7 @@ h1{font-size:clamp(62px,8.4vw,122px);line-height:.93}
 h1 span{display:block}
 .oi{font-size:clamp(18px,1.6vw,21px);max-width:33em;margin:32px 0 30px;color:var(--c)}.oi b{color:#fff;font-weight:700}
 .bt{display:inline-block;background:var(--l);color:var(--m);font-weight:700;padding:14px 26px;border-radius:99px;text-decoration:none;transition:transform .2s}
-.bt:hover{transform:translateY(-3px)}.bt.g{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff55;margin-left:8px}
+.bt:hover{transform:translateY(-3px)}.bt.g{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff55}.bts{display:flex;flex-wrap:wrap;gap:10px}
 .ret{position:relative;width:min(400px,82%);margin:auto}
 .selo{position:absolute;left:78.5%;top:73.7%;width:42%;aspect-ratio:1;transform:translate(-50%,-50%)}
 .selo svg{width:100%;height:100%;display:block}.selo .g{transform-origin:50% 50%;animation:gira 22s linear infinite}
@@ -108,7 +108,7 @@ dialog button{position:sticky;top:10px;left:10px;float:left;margin:10px;z-index:
 @media(max-width:900px){
  nav{display:none}.top{grid-template-columns:1fr;padding:20px 0 70px}.ret{width:min(330px,80%);margin:10px auto 0 0}
  .res dl,.cx{grid-template-columns:1fr}.res dl{gap:24px}
- .cap{padding:80px 0 40px}.abre{min-height:590px}.abre h2{font-size:clamp(44px,14.2vw,120px)}.pol{width:clamp(112px,30vw,170px)}
+ .cap{padding:80px 0 40px}.abre{min-height:clamp(490px,118vw,590px)}.bts{gap:8px}.bts .bt{padding:13px 18px}.abre h2{font-size:clamp(44px,14.2vw,120px)}.pol{width:clamp(112px,30vw,170px)}
  .nomes{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-24px;padding:4px 24px 10px;scrollbar-width:none}.nomes button{flex:none}
  .caso{grid-template-columns:1fr;gap:26px}.quadro{grid-row:1}
  .eixo{font-size:11px}.eixo span:first-child{visibility:hidden}
@@ -131,7 +131,7 @@ dialog button{position:sticky;top:10px;left:10px;float:left;margin:10px;z-index:
  <div>
   <h1 aria-label="hey, oieee, salut, hola!"><span>hey,</span><span class="lime">oieee,</span><span>salut,</span><span>hola!</span></h1>
   <p class="oi" data-en="I'm <b>Nathália Brandão</b>. I started my design career creating social media posts, and 6 years later those posts have evolved into branding, packaging and advertising campaigns. Today I also work in planning, art direction and project management, from the initial brief to final delivery.">Eu sou a <b>Nathália Brandão</b>. Comecei como designer criando posts para redes sociais e, 6 anos depois, esses posts se transformaram em branding, embalagens e campanhas publicitárias. Hoje também atuo no planejamento, direção de arte e gestão de projetos, do briefing à entrega final.</p>
-  <a class="bt" href="#projetos" data-en="See the projects">Ver os projetos</a><a class="bt g" href="#contato" data-en="Contact me">Falar comigo</a>
+  <div class="bts"><a class="bt" href="#projetos" data-en="See the projects">Ver os projetos</a><a class="bt g" href="#contato" data-en="Contact me">Falar comigo</a></div>
  </div>
  <div class="ret"><img src="assets/retrato.jpg" width="600" height="889" alt="Nathália Brandão sorrindo, de camisa listrada, com uma caneca amarela nas mãos">
   <div class="selo" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="#e8f25c"/><defs><path id="c" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><g class="g"><text fill="#80a9dd" font-size="21" font-weight="600" font-family="Kumbh Sans" textLength="455"><textPath href="#c">Once upon a design · Once upon a design · </textPath></text></g><g fill="#80a9dd"><path d="M100 78l17 34-9 24H92l-9-24z"/><rect x="93" y="58" width="14" height="13" rx="2"/><circle cx="62" cy="100" r="6"/><circle cx="138" cy="100" r="6"/></g><path d="M62 94c3-18 16-29 31-30M138 94c-3-18-16-29-31-30" fill="none" stroke="#80a9dd" stroke-width="3.5"/><circle cx="100" cy="113" r="5" fill="#e8f25c"/><path d="M100 80v30" stroke="#e8f25c" stroke-width="2.5"/></svg></div></div>
